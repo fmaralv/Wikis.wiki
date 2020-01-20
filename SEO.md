@@ -27,6 +27,5 @@ TODO
 
 
 ## Black Hat SEO <a name="Black_Hat_SEO"></a>
+* [10 cosas que deberías saber sobre Black Hat](https://chuiso.com/10-cosas-sobre-black-hat-seo/)
 
-
-(#SEO_Interno_y_técnico)
