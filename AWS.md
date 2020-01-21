@@ -1,16 +1,19 @@
 
 # Tabla de contenidos
 
-1. [AWS Lambda](#AWS_Lambda)
-2. [AWS S3](#AWS_S3)
-2. [Amazon API Gateway](#Amazon_API_Gateway)
-3. [Amazon Cognito](#https://aws.amazon.com/es/cognito/)
 
- 2.1 [El Principio de Pareto](#El_Principio_de_Pareto)<br>
- 2.2 [Ley de Parkinson](#Ley_de_Parkinson)<br>
- 2.3 [Primera Ley de Newton sobre el Movimiento](#Primera_Ley_de_Newton_sobre_el_Movimiento)<br>
+1. [Listado de servicios de AWS](#Servicios_AWS)
+2. [AWS Lambda](#AWS_Lambda)
+3. [AWS S3](#AWS_S3)
+4. [AWS API Gateway](#AWS_API_Gateway)
+5. [AWS Cognito](#AWS_Cognito)
+6. [AWS SES](#AWS_SES)
+
 
 ***
+## Listado de servicios de AWS <a name="AWS_Lambda"></a>
+* [Listado de servicios de AWS](https://www.linkedin.com/pulse/listado-de-todos-los-servicios-amazon-web-services-daniel-pe%C3%B1a-silva/
+)
 
 ## AWS Lambda <a name="AWS_Lambda"></a>
 
