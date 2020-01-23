@@ -5,10 +5,13 @@
  2.1 [Paginas imprescindibles en un blog](#Paginas_imprescindibles_en_un_blog)<br>
 3. [Obtener Visibilidad](#Obtener_Visibilidad)
 4. [Monetización](#Monetización)<br>
-5. [Wordpress Plugings)](#Wordpress_Plugings)<br>
- 5.1 [Plugings Video](#Plugins_video)<br>
- 5.2 [Plugings Chat](#Plugins_chat)<br>
-6. [Blogs](#Blogs)
+5. [Wordpress Plugins)](#Wordpress_Plugins)<br>
+ 5.1 [Plugins Video](#Plugins_video)<br>
+ 5.2 [Plugins Chat](#Plugins_chat)<br>
+ 5.3 [Plugins SEO](#Plugins_seo)<br>
+6. [Analítica](#Analitica)<br>
+ 6.1 [Kpi's](#kpi's)<br>
+7. [Blogs](#Blogs)
 
 
 ***
@@ -33,6 +36,10 @@
 ## Obtener Visibilidad <a name="Obtener_Visibilidad"></a>
 * [Cómo generar más de 3.000 visitas en el primer mes de vida de tu blog sin gastarte un dólar
 :pushpin:](https://andrearojas.net/como-generar-visitas-primer-mes/)
+*
+3 ESTRATEGIAS INCREÍBLEMENTE PODEROSAS PARA PASAR DE 0 A 10000 VISITAS EN 3 MESES
+
+https://www.lifestylealcuadrado.com/de-0-a-10000-visitas-en-3-meses/
 
 
 
@@ -40,13 +47,23 @@
 * [3 claves para conseguir monetizar tu blog y no morir en el intento](https://inteligenciaviajera.com/claves-monetizar-blog/)
 
 
-## Wordpress Plugings <a name="Wordpress_plugins"></a>
+## Wordpress Plugins <a name="Wordpress_plugins"></a>
 
-### Plugings Video <a name="Plugins_video"></a>
+### Plugins Video <a name="Plugins_video"></a>
 * [Los mejores plugins de video](https://www.webempresa.com/blog/mejores-plugins-video-gratuitos-wordpress.html)
 
-### Plugings Chat<a name="Plugins_chat"></a>
+### Plugins Chat<a name="Plugins_chat"></a>
 * [Olark live chat](https://www.olark.com/help/wordpress-plugin/)
+
+### Plugins SEO <a name="Plugins_seot"></a>
+* [Olark live chat](https://www.olark.com/help/wordpress-plugin/)
+
+https://yoast.com/wordpress/plugins/seo/?gclid=CjwKCAiAgqDxBRBTEiwA59eEN-FasicFkXPPh9KADNDGT_VgHmRAKSbySHj-NrjiESoqY3cLcf-4_RoCUv8QAvD_BwE
+
+## Analítica <a name="Analítica"></a>
+
+### Kpi's <a name="Kpi's"></a>
+* [Métricas básicas para saber si tu blog está funcionando :pushpin:](https://www.fundacioncruzcampo.com/talentage/metricas-basicas-para-saber-si-tu-blog-esta-funcionando/)
 
 
 ## Blogs <a name="Blogs"></a>
