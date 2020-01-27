@@ -1,5 +1,8 @@
 [Overview General de Marketing Digital]: (https://es.slideshare.net/fmaralv/mobile-mobile-marketing-52839808)
 
+Marketin de afiliados
+https://inteligenciaviajera.com/curso-resenas/
+
 
 # Table of contents
 1. [Primer Tema](#introduction)
