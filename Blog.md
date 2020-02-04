@@ -5,13 +5,14 @@
  2.1 [Paginas imprescindibles en un blog](#Paginas_imprescindibles_en_un_blog)<br>
 3. [Obtener Visibilidad](#Obtener_Visibilidad)
 4. [Monetización](#Monetización)<br>
-5. [Wordpress Plugins)](#Wordpress_Plugins)<br>
- 5.1 [Plugins Video](#Plugins_video)<br>
- 5.2 [Plugins Chat](#Plugins_chat)<br>
- 5.3 [Plugins SEO](#Plugins_seo)<br>
-6. [Analítica](#Analitica)<br>
- 6.1 [Kpi's](#kpi's)<br>
-7. [Blogs](#Blogs)
+5. [Wordpress Themes)](#Wordpress_Themes)<br>
+6. [Wordpress Plugins)](#Wordpress_Plugins)<br>
+ 6.1 [Plugins Video](#Plugins_video)<br>
+ 6.2 [Plugins Chat](#Plugins_chat)<br>
+ 6.3 [Plugins SEO](#Plugins_seo)<br>
+7. [Analítica](#Analitica)<br>
+ 8.1 [Kpi's](#kpi's)<br>
+8. [Blogs](#Blogs)
 
 
 ***
@@ -47,7 +48,12 @@ https://www.lifestylealcuadrado.com/de-0-a-10000-visitas-en-3-meses/
 * [3 claves para conseguir monetizar tu blog y no morir en el intento](https://inteligenciaviajera.com/claves-monetizar-blog/)
 
 
-## Wordpress Plugins <a name="Wordpress_plugins"></a>
+## Wordpress Themes <a name="Wordpress_Themes"></a>
+* [ Download - Metro Pro Genesis Child Theme](https://www.genesisforwp.com/free-download-metro-pro-genesis-child-theme/)
+
+
+## Wordpress Plugins <a name="Wordpress_Plugins"></a>
+
 
 ### Plugins Video <a name="Plugins_video"></a>
 * [Los mejores plugins de video](https://www.webempresa.com/blog/mejores-plugins-video-gratuitos-wordpress.html)
