@@ -5,11 +5,36 @@ https://inteligenciaviajera.com/curso-resenas/
 
 https://inteligenciaviajera.com/que-es-el-email-marketing/#Quieres_mis_plantillas_y_ejemplos_de_email_marketing
 
-# Table of contents
-1. [Email Marketing](#email_marketing)
-2. [Segundo Tema](#paragraph1)
-    1. [Sub Tema](#subparagraph1)
-3. [Tercer Tema](#paragraph2)
+# Tabla de contenidos
+1. [Introducción al marketing digital](#)
+    1.1 [Introducción al marketing digital, a los buscadores, el PULL y el PUSH](#)
+    1.2 [Estrategias de marketing de digital, el buyer persona y el AIDAS](#)
+    1.3 [Modelos de negocio en internet y sus peculiaridades estratégicas](#)
+2. [PPC/SEM: La Red de Búsqueda](#)
+    2.1. [Estrategia y estructuración en red de búsqueda](#)
+    2.2. [Tipos y métodos de optimización del SEM en red de búsqueda](#)
+    2.3. [Interfaz de Adwords vs Adwords Editor](#)
+    2.4. [Planificación de la inversión en PPC (Métricas medias de mercado)](#)
+3. [PPC/SEM: Display, Programática y Remarketing](#)
+    3.1 [Publicidad de display PPC/SEM](#)
+    3.2 [Publicidad programática](#)
+    3.3 [Remarketing, Video, Shopping,...](#)
+    3.4 [Creador de anuncios de display](#)
+    3.5 [Casos de éxito en display](#)
+4. [Social Media](#)
+    4.1 [Estrategias de Social Media](#)
+    4.2 [Social Media Branding](#)
+    4.3 [SM Audit y Plan Social Media](#)
+    4.4 [Herramientas de Gestión de Social Media](#)
+    4.4 [Casos de éxito en Social Media](#)
+5. [SEO ](#)
+    5.1 [SEO Introducción y estrategia (Kw Research + Estructuras)](#)
+    5.2 [SEO Interno y técnico](#)
+    5.3 [SEO Externo y linkbuilding](#)
+    5.4 [SEO para Wordpress (Plugins básicos y operativa)](#)
+    5.5 [Herramientas SEO (Moz, hrefs, etc..)](#)
+
+
 
 ## Primer Tema <a name="introduction"></a>
 Some introduction text, formatted in heading 2 style
