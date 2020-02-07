@@ -6,8 +6,8 @@ https://inteligenciaviajera.com/curso-resenas/
 https://inteligenciaviajera.com/que-es-el-email-marketing/#Quieres_mis_plantillas_y_ejemplos_de_email_marketing
 
 # Tabla de contenidos
-1. [Introducción al marketing digital](#)
-    1.1 [Introducción al marketing digital, a los buscadores, el PULL y el PUSH](#)
+1. [Introducción al marketing digital](#)<br>
+    1.1 [Introducción al marketing digital, a los buscadores, el PULL y el PUSH](#)<br>
     1.2 [Estrategias de marketing de digital, el buyer persona y el AIDAS](#)
     1.3 [Modelos de negocio en internet y sus peculiaridades estratégicas](#)
 2. [PPC/SEM: La Red de Búsqueda](#)
