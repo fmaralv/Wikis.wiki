@@ -13,6 +13,13 @@
 ## Maps <a name="Maps"></a>
 ### Extension .KML <a name="Extension_.KML"></a>
 * [Tutorial de KML :pushpin:](https://developers.google.com/kml/documentation/kml_tut?csw=1)
+* [KML Reference :pushpin:](https://developers.google.com/kml/documentation/kmlreference)
+* [Creating KML Files for Your Custom Google Maps :pushpin:](https://www.instructables.com/id/Creating-KML-Files-For-Your-Custom-Google-Maps/)
+
+
+
+
+
 
 
 ## YouTube <a name="YouTube"></a>
