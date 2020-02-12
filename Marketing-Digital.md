@@ -1,5 +1,10 @@
 [Overview General de Marketing Digital]: (https://es.slideshare.net/fmaralv/mobile-mobile-marketing-52839808)
 
+[Overview General de Marketing Digital]: (https://aulacm.com/365-ideas-marketing-y-publicidad-digital/)
+
+
+
+
 Marketin de afiliados
 https://inteligenciaviajera.com/curso-resenas/
 
@@ -33,8 +38,16 @@ https://inteligenciaviajera.com/que-es-el-email-marketing/#Quieres_mis_plantilla
     5.3 [SEO Externo y linkbuilding](#)<br>
     5.4 [SEO para Wordpress (Plugins básicos y operativa)](#)<br>
     5.5 [Herramientas SEO (Moz, hrefs, etc..)](#)<br>
+5. [Copywriting](#Copywriting)<br>
 
 
+
+## Copywriting <a name="Copywriting"></a>
+* [8 Fórmulas de copywriting fáciles de aplicar en Marketing Digital :pushpin:](https://aulacm.com/formulas-copywriting-aida-pas-pastor-4u/)
+
+
+
+ 
 
 ## Primer Tema <a name="introduction"></a>
 Some introduction text, formatted in heading 2 style
