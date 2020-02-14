@@ -3,6 +3,7 @@
 1. [Maps](#Maps)<br>
   1.1 [Extension .KML](#Extension_.KML)<br>
   1.2 [Maps JavaScript API](#Maps_JavaScript_API )<br>
+  1.3 [XML](#XML)<br>
 2. [Routes](#AWS_S3)
 3. [Places](#Amazon_API_Gateway)
 4. [YouTube](#YouTube)<br>
@@ -16,10 +17,14 @@
 * [Tutorial de KML :pushpin:](https://developers.google.com/kml/documentation/kml_tut?csw=1)
 * [KML Reference :pushpin:](https://developers.google.com/kml/documentation/kmlreference)
 * [Creating KML Files for Your Custom Google Maps :pushpin:](https://www.instructables.com/id/Creating-KML-Files-For-Your-Custom-Google-Maps/)
+* [Displaying KML file in Google Maps:pushpin:](https://developers.google.com/maps/documentation/javascript/kml)
+
 
 ### Maps JavaScript API <a name="Maps_JavaScript_API"></a>
 * [Tutorial Maps JavaScript API :pushpin:](https://developers.google.com/maps/documentation/javascript/tutorial)
 * [Referencia Maps JavaScript API :pushpin:](https://developers.google.com/maps/documentation/javascript/reference)
+
+### XML <a name="XML"></a>
 
 
 ## YouTube <a name="YouTube"></a>
