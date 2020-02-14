@@ -25,7 +25,10 @@
 * [Referencia Maps JavaScript API :pushpin:](https://developers.google.com/maps/documentation/javascript/reference)
 
 ### XML <a name="XML"></a>
+* [AJAX - loadXMLDoc:pushpin:](https://www.w3schools.com/js/js_ajax_xmlfile.asp)
 
+### JS<a name="JS"></a>
+* [Ejecutar Javascript sin Navegador :pushpin:](https://es.stackoverflow.com/questions/28320/c%C3%B3mo-hago-que-un-archivo-js-sea-ejecutable-desde-windows)
 
 ## YouTube <a name="YouTube"></a>
 ### Ayuda de YouTube <a name="Ayuda_de_YouTube"></a>
